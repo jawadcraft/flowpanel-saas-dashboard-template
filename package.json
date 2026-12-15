@@ -30,7 +30,8 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "qa": "node scripts/qa.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

@@ -4,6 +4,9 @@ A free, open-source **SaaS dashboard template** built with **React, TypeScript a
 
 **Live demo:** [flowpanel.jawadiftikhar.com](https://flowpanel.jawadiftikhar.com/)
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/flowpanel-saas-dashboard-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/flowpanel-saas-dashboard-template).
+
 > Looking for a **free admin dashboard** or **React dashboard template** you can actually ship? Clone this repo, run `npm install`, and start building. No paid components, no locked pages.
 
 ## Hire me
@@ -94,3 +97,5 @@ The demo is deployed at **[flowpanel.jawadiftikhar.com](https://flowpanel.jawadi
 ## License
 
 MIT © 2026 [Jawad Iftikhar](https://www.jawadiftikhar.com). Free to use, modify and distribute. Attribution is appreciated but not required.
+
+Custom resources - imagery, brand marks, editorial content and other original assets - are the property of Flowpanel and are licensed by [Jawad Iftikhar](https://www.jawadiftikhar.com). They are not covered by the MIT license and may not be reused without written permission.

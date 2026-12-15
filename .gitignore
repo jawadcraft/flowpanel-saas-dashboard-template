@@ -3,3 +3,10 @@ dist
 dist-ssr
 *.local
 .DS_Store
+.env
+.env.*
+!.env.example
+*.log
+.playwright-mcp/
+.git__nested_bak/
+*.tsbuildinfo
