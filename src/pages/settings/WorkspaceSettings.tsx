@@ -51,7 +51,7 @@ export function WorkspaceSettings() {
             </span>
             <div className="min-w-0">
               <p className="text-[12px] font-medium text-fg">Workspace logo</p>
-              <p className="text-[10.5px] text-muted">velora.app/{form.slug || 'workspace'}</p>
+              <p className="text-[10.5px] text-muted">flowpanel.app/{form.slug || 'workspace'}</p>
               <div className="mt-1.5 flex flex-wrap gap-1.5">
                 {logoColors.map((color) => (
                   <button
@@ -68,11 +68,11 @@ export function WorkspaceSettings() {
 
           <div className="grid gap-4 sm:grid-cols-2">
             <Field label="Workspace name" error={errors.name}>
-              <Input value={form.name} invalid={!!errors.name} onChange={(event) => setForm({ ...form, name: event.target.value })} placeholder="Velora" />
+              <Input value={form.name} invalid={!!errors.name} onChange={(event) => setForm({ ...form, name: event.target.value })} placeholder="Flowpanel" />
             </Field>
             <Field label="Workspace URL" error={errors.slug} hint="Lowercase letters, numbers and hyphens.">
               <div className="flex items-center rounded-lg border border-line bg-surface shadow-sm focus-within:border-brand focus-within:ring-2 focus-within:ring-brand/20">
-                <span className="pl-3 text-[11px] text-faint">velora.app/</span>
+                <span className="pl-3 text-[11px] text-faint">flowpanel.app/</span>
                 <input
                   value={form.slug}
                   onChange={(event) => setForm({ ...form, slug: event.target.value.toLowerCase() })}
@@ -151,7 +151,7 @@ export function WorkspaceSettings() {
               size="sm"
               leftIcon={<Download className="h-3 w-3" />}
               onClick={() => {
-                downloadFile(`velora-workspace-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(state, null, 2), 'application/json');
+                downloadFile(`flowpanel-workspace-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(state, null, 2), 'application/json');
                 toast({ title: 'Workspace exported', variant: 'success' });
               }}
             >

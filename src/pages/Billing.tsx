@@ -56,7 +56,7 @@ export default function Billing() {
   const [planTarget, setPlanTarget] = useState<Plan | null>(null);
   const [paymentOpen, setPaymentOpen] = useState(false);
   const [invoiceOpen, setInvoiceOpen] = useState(false);
-  const [payment, setPayment] = useLocalStorage<PaymentMethod>('velora-payment-method', {
+  const [payment, setPayment] = useLocalStorage<PaymentMethod>('flowpanel-payment-method', {
     brand: 'Visa',
     last4: '4242',
     expiry: '08/28',
@@ -89,7 +89,7 @@ export default function Billing() {
     downloadFile(
       `${invoice.number}.txt`,
       [
-        'VELORA, INC.',
+        'Flowpanel, INC.',
         `INVOICE ${invoice.number}`,
         `Issued: ${formatDate(invoice.issuedAt)}`,
         `Due: ${formatDate(invoice.dueAt)}`,
@@ -303,7 +303,7 @@ export default function Billing() {
         columns={columns}
         pageSize={6}
         selectable
-        csvName="velora-invoices.csv"
+        csvName="flowpanel-invoices.csv"
         searchKeys={['number', 'description']}
         searchPlaceholder="Search invoicesâ€¦"
         emptyTitle="No invoices yet"
@@ -453,7 +453,7 @@ export default function Billing() {
             </Select>
           </Field>
           <Field label="Description" error={invoiceErrors.description} className="sm:col-span-2">
-            <Input value={invoiceForm.description} invalid={!!invoiceErrors.description} onChange={(event) => setInvoiceForm({ ...invoiceForm, description: event.target.value })} placeholder="Business plan · monthly" />
+            <Input value={invoiceForm.description} invalid={!!invoiceErrors.description} onChange={(event) => setInvoiceForm({ ...invoiceForm, description: event.target.value })} placeholder="Business plan ï¿½ monthly" />
           </Field>
           <Field label="Due date" className="sm:col-span-2">
             <Input type="date" value={invoiceForm.dueAt} onChange={(event) => setInvoiceForm({ ...invoiceForm, dueAt: event.target.value })} />

@@ -1,5 +1,5 @@
 {
-  "name": "velora-saas-dashboard",
+  "name": "flowpanel-saas-dashboard-template",
   "private": true,
   "version": "1.0.0",
   "description": "Free, open-source SaaS dashboard template built with React, TypeScript, Tailwind CSS, Recharts and Lucide.",
@@ -15,13 +15,13 @@
     "vite",
     "recharts"
   ],
-  "homepage": "https://jawadiftikhar-dev.github.io/velora-saas-dashboard/",
+  "homepage": "https://flowpanel.jawadiftikhar.com/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jawadiftikhar-dev/velora-saas-dashboard.git"
+    "url": "https://github.com/jawadcraft/flowpanel-saas-dashboard-template.git"
   },
   "bugs": {
-    "url": "https://github.com/jawadiftikhar-dev/velora-saas-dashboard/issues"
+    "url": "https://github.com/jawadcraft/flowpanel-saas-dashboard-template/issues"
   },
   "author": "Jawad Iftikhar (https://www.jawadiftikhar.com)",
   "license": "MIT",

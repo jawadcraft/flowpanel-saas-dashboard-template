@@ -585,7 +585,7 @@ export function ProductModal({ open, onClose, product }: { open: boolean; onClos
     >
       <div className="grid gap-4 sm:grid-cols-2">
         <Field label="Name" error={errors.name} className="sm:col-span-2">
-          <Input value={form.name} invalid={!!errors.name} onChange={(event) => setForm({ ...form, name: event.target.value })} placeholder="Velora Pro" />
+          <Input value={form.name} invalid={!!errors.name} onChange={(event) => setForm({ ...form, name: event.target.value })} placeholder="Flowpanel Pro" />
         </Field>
         <Field label="Description" className="sm:col-span-2">
           <Textarea rows={3} value={form.description} onChange={(event) => setForm({ ...form, description: event.target.value })} placeholder="What does this product include?" />

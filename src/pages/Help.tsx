@@ -43,7 +43,7 @@ const articles: Article[] = [
   {
     id: 'a_invite',
     category: 'Getting started',
-    title: 'Invite your team to Velora',
+    title: 'Invite your team to Flowpanel',
     summary: 'Add teammates, choose their role and manage pending invitations.',
     body: [
       'Open Team from the sidebar and choose Invite member. Enter the person’s name and work email, pick a role (Admin, Member or Viewer) and select their department. They will receive an invitation email with a secure sign-up link.',
@@ -124,17 +124,17 @@ const articles: Article[] = [
     id: 'a_slack',
     category: 'Integrations',
     title: 'Connect Slack notifications',
-    summary: 'Route Velora activity into the channels your team watches.',
+    summary: 'Route Flowpanel activity into the channels your team watches.',
     body: [
       'Open Integrations, find Slack and choose Connect. Authorize the workspace, then pick which events (mentions, project updates, billing) should post to which channels.',
-      'You can disconnect at any time from the integration panel. Existing Slack messages stay in Slack; Velora simply stops sending new ones.',
+      'You can disconnect at any time from the integration panel. Existing Slack messages stay in Slack; Flowpanel simply stops sending new ones.',
     ],
   },
   {
     id: 'a_apikey',
     category: 'API & developers',
     title: 'Create your first API key',
-    summary: 'Authenticate scripts and integrations against the Velora API.',
+    summary: 'Authenticate scripts and integrations against the Flowpanel API.',
     body: [
       'Go to Settings → Security → API keys and create a key with a descriptive name. Copy it immediately: the full key is only shown once.',
       'Use the key as a bearer token in the Authorization header. Rotate keys regularly and revoke any key you no longer need. Requests are rate-limited per plan.',
@@ -152,7 +152,7 @@ const faqs = [
     a: 'Yes. Plans can be changed at any time from Billing → Plans. Upgrades apply immediately with proration, while downgrades take effect at the end of the current billing period.',
   },
   {
-    q: 'Does Velora support SSO?',
+    q: 'Does Flowpanel support SSO?',
     a: 'SAML-based single sign-on is available on the Enterprise plan, along with SCIM provisioning. Contact your account manager to configure it.',
   },
   {

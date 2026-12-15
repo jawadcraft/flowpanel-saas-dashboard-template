@@ -44,7 +44,7 @@ export default function Tasks() {
   const { state, updateItem, removeItem } = useApp();
   const { toast } = useToast();
   const [searchParams, setSearchParams] = useSearchParams();
-  const [view, setView] = useLocalStorage<'board' | 'list' | 'calendar'>('velora-tasks-view', 'board');
+  const [view, setView] = useLocalStorage<'board' | 'list' | 'calendar'>('flowpanel-tasks-view', 'board');
   const [query, setQuery] = useState('');
   const [assignee, setAssignee] = useState('all');
   const [priority, setPriority] = useState('all');
@@ -247,7 +247,7 @@ export default function Tasks() {
           pageSize={10}
           hideSearch
           selectable
-          csvName="velora-tasks.csv"
+          csvName="flowpanel-tasks.csv"
           onRowClick={(task) => setSelectedTaskId(task.id)}
           emptyTitle="No tasks match your filters"
           emptyDescription="Adjust the filters or create a new task."

@@ -1,8 +1,8 @@
-# Velora · Free SaaS Dashboard Template
+# Flowpanel · Free SaaS Dashboard Template
 
-A free, open-source **SaaS dashboard template** built with **React, TypeScript and Tailwind CSS**. Velora includes 20+ fully designed pages for analytics, billing, CRM, project management, tasks, team management, reports, integrations, settings and authentication — ready to download, customize and connect to your backend.
+A free, open-source **SaaS dashboard template** built with **React, TypeScript and Tailwind CSS**. Flowpanel includes 20+ fully designed pages for analytics, billing, CRM, project management, tasks, team management, reports, integrations, settings and authentication — ready to download, customize and connect to your backend.
 
-**Live demo:** [jawadiftikhar-dev.github.io/velora-saas-dashboard](https://jawadiftikhar-dev.github.io/velora-saas-dashboard/)
+**Live demo:** [flowpanel.jawadiftikhar.com](https://flowpanel.jawadiftikhar.com/)
 
 > Looking for a **free admin dashboard** or **React dashboard template** you can actually ship? Clone this repo, run `npm install`, and start building. No paid components, no locked pages.
 
@@ -32,8 +32,8 @@ React 18 · TypeScript · Vite · Tailwind CSS · React Router · Recharts · Lu
 ## Download & run
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/velora-saas-dashboard.git
-cd velora-saas-dashboard
+git clone https://github.com/jawadcraft/flowpanel-saas-dashboard-template.git
+cd flowpanel-saas-dashboard-template
 npm install
 npm run dev      # http://localhost:5173
 npm run build    # type-check + production build
@@ -73,15 +73,15 @@ src/
 
 ## Persistence
 
-- Workspace data: `velora-state-v1`
-- Theme: `velora-theme`
+- Workspace data: `flowpanel-state-v1`
+- Theme: `flowpanel-theme`
 - Sidebar, saved views and security/session preferences use their own `localStorage` keys.
 
 Reset everything from **Settings → Workspace → Reset demo data**, or clear site storage in your browser.
 
 ## Deployment
 
-The demo is deployed to GitHub Pages under `/velora-saas-dashboard/`. Set `VITE_BASE_PATH=/velora-saas-dashboard/` when building for a subpath; the router reads Vite's `BASE_URL` automatically. A `404.html` fallback keeps deep links working on static hosts.
+The demo is deployed at **[flowpanel.jawadiftikhar.com](https://flowpanel.jawadiftikhar.com/)** on GitHub Pages with a custom domain. For subpath hosting (e.g. `https://<org>.github.io/<repo>/`), set `VITE_BASE_PATH=/<repo>/`; the router reads Vite's `BASE_URL` automatically. A host-aware `404.html` fallback keeps deep links working on both custom domains and project pages.
 
 ## Quality
 

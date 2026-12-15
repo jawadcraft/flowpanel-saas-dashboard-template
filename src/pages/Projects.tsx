@@ -40,7 +40,7 @@ export default function Projects() {
   const { toast } = useToast();
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
-  const [view, setView] = useLocalStorage<'grid' | 'list'>('velora-projects-view', 'grid');
+  const [view, setView] = useLocalStorage<'grid' | 'list'>('flowpanel-projects-view', 'grid');
   const [query, setQuery] = useState('');
   const [status, setStatus] = useState<(typeof statusFilters)[number]>('all');
   const [sort, setSort] = useState('recent');
@@ -318,7 +318,7 @@ export default function Projects() {
           pageSize={8}
           searchKeys={['name', 'description', (row) => row.tags.join(' ')]}
           searchPlaceholder="Search projects…"
-          csvName="velora-projects.csv"
+          csvName="flowpanel-projects.csv"
           onRowClick={(row) => navigate(`/projects/${row.id}`)}
           emptyTitle="No projects found"
           emptyDescription="Try another search or create a new project."

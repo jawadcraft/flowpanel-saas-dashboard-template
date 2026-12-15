@@ -59,7 +59,7 @@ export function Sidebar({
         </button>
 
         <div className={cn('flex h-14 items-center gap-2.5 border-b border-line px-3', collapsed && 'lg:justify-center lg:px-0')}>
-          <Link to="/" className="flex min-w-0 items-center gap-2.5" aria-label="Velora home">
+          <Link to="/" className="flex min-w-0 items-center gap-2.5" aria-label="Flowpanel home">
             <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-[#7c6bff] to-[#4f3ddb] text-[13px] font-bold text-white shadow-sm">
               V
             </span>

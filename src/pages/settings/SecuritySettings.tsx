@@ -59,10 +59,10 @@ export function SecuritySettings() {
   const [password, setPassword] = useState({ current: '', next: '', confirm: '' });
   const [showPassword, setShowPassword] = useState(false);
   const [passwordErrors, setPasswordErrors] = useState<Record<string, string>>({});
-  const [twoFactor, setTwoFactor] = useLocalStorage('velora-2fa-enabled', true);
+  const [twoFactor, setTwoFactor] = useLocalStorage('flowpanel-2fa-enabled', true);
   const [codesOpen, setCodesOpen] = useState(false);
-  const [sessions, setSessions] = useLocalStorage<Session[]>('velora-sessions', seedSessions);
-  const [keys, setKeys] = useLocalStorage<ApiKey[]>('velora-api-keys', seedKeys);
+  const [sessions, setSessions] = useLocalStorage<Session[]>('flowpanel-sessions', seedSessions);
+  const [keys, setKeys] = useLocalStorage<ApiKey[]>('flowpanel-api-keys', seedKeys);
   const [keyOpen, setKeyOpen] = useState(false);
   const [keyName, setKeyName] = useState('');
   const [generatedKey, setGeneratedKey] = useState('');
@@ -324,7 +324,7 @@ export function SecuritySettings() {
         description="Each code can be used once if you lose access to your authenticator."
         footer={
           <>
-            <Button variant="ghost" onClick={() => downloadFile('velora-recovery-codes.txt', recoveryCodes.join('\n'), 'text/plain')} leftIcon={<Download className="h-3 w-3" />}>Download</Button>
+            <Button variant="ghost" onClick={() => downloadFile('flowpanel-recovery-codes.txt', recoveryCodes.join('\n'), 'text/plain')} leftIcon={<Download className="h-3 w-3" />}>Download</Button>
             <Button variant="primary" onClick={() => copy(recoveryCodes.join('\n'), 'Recovery codes copied')}>Copy codes</Button>
           </>
         }
@@ -486,7 +486,7 @@ export function NotificationSettings() {
             { icon: <Mail className="h-4 w-4" />, name: 'Email', detail: state.profile.email, status: 'Enabled', action: null },
             { icon: <Bell className="h-4 w-4" />, name: 'Push', detail: 'This browser', status: 'Enabled', action: null },
             { icon: <MessageSquare className="h-4 w-4" />, name: 'In-app', detail: 'Notification center', status: 'Always on', action: null },
-            { icon: <Plug className="h-4 w-4" />, name: 'Slack', detail: '#velora-activity', status: 'Connected', action: () => navigate('/integrations') },
+            { icon: <Plug className="h-4 w-4" />, name: 'Slack', detail: '#flowpanel-activity', status: 'Connected', action: () => navigate('/integrations') },
           ].map((channel) => (
             <div key={channel.name} className="flex items-center gap-2.5 rounded-lg border border-line bg-bg/50 px-3 py-2.5">
               <span className="flex h-7 w-7 items-center justify-center rounded-md bg-fg/[0.04] text-muted">{channel.icon}</span>

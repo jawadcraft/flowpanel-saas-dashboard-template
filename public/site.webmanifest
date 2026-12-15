@@ -1,6 +1,6 @@
 {
-  "name": "Velora · Free SaaS Dashboard Template",
-  "short_name": "Velora",
+  "name": "Flowpanel · Free SaaS Dashboard Template",
+  "short_name": "Flowpanel",
   "description": "Free, open-source SaaS dashboard template built with React, TypeScript and Tailwind CSS.",
   "start_url": "./",
   "scope": "./",

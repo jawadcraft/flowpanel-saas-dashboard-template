@@ -193,7 +193,7 @@ export default function Reports() {
               variant="secondary"
               leftIcon={<Download className="h-3.5 w-3.5" />}
               onClick={() => {
-                exportCsv('velora-reports.csv', state.reports.map((report) => ({ Name: report.name, Type: report.type, Schedule: report.schedule, Status: report.status, 'Last run': report.lastRun })));
+                exportCsv('flowpanel-reports.csv', state.reports.map((report) => ({ Name: report.name, Type: report.type, Schedule: report.schedule, Status: report.status, 'Last run': report.lastRun })));
                 toast({ title: 'All reports exported', variant: 'success' });
               }}
             >
@@ -308,7 +308,7 @@ export default function Reports() {
         data={filtered}
         columns={columns}
         pageSize={7}
-        csvName="velora-reports.csv"
+        csvName="flowpanel-reports.csv"
         searchKeys={['name', 'type']}
         searchPlaceholder="Search reports…"
         emptyTitle="No reports match"

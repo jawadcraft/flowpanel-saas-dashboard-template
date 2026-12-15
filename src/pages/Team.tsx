@@ -190,7 +190,7 @@ export default function Team() {
           data={members}
           columns={columns}
           pageSize={8}
-          csvName="velora-team.csv"
+          csvName="flowpanel-team.csv"
           searchKeys={['name', 'email', 'department']}
           searchPlaceholder="Search team…"
           onRowClick={(row) => setSelectedMemberId(row.id)}

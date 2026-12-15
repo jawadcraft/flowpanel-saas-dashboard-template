@@ -2,8 +2,8 @@ import { createContext, useCallback, useContext, useEffect, useState, type React
 import { seedState } from '@/data/seed';
 import type { AppState, CollectionKey, Theme } from '@/types';
 
-const STORAGE_KEY = 'velora-state-v1';
-const THEME_KEY = 'velora-theme';
+const STORAGE_KEY = 'flowpanel-state-v1';
+const THEME_KEY = 'flowpanel-theme';
 
 type CollectionItem<K extends CollectionKey> = AppState[K][number];
 

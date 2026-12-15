@@ -32,7 +32,7 @@ function AuthLayout({ title, description, children, footer }: { title: string; d
         <div className="relative">
           <div className="flex items-center gap-2.5">
             <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-[#8a79ff] to-[#5a45e8] text-sm font-bold shadow-lg">V</span>
-            <span className="text-sm font-semibold tracking-tight">Velora</span>
+            <span className="text-sm font-semibold tracking-tight">Flowpanel</span>
           </div>
           <h1 className="mt-16 max-w-md text-[32px] font-semibold leading-[1.15] tracking-tight text-white">
             The operating system for modern SaaS teams.
@@ -59,7 +59,7 @@ function AuthLayout({ title, description, children, footer }: { title: string; d
               {[0, 1, 2, 3, 4].map((star) => <Star key={star} className="h-3 w-3 fill-current" />)}
             </div>
             <p className="mt-2 text-[12.5px] leading-relaxed text-white/75">
-              “Velora replaced four tools for us. The team actually enjoys updating projects now.”
+              “Flowpanel replaced four tools for us. The team actually enjoys updating projects now.”
             </p>
             <div className="mt-3 flex items-center gap-2">
               <Avatar name="Amara Osei" color="#a78bfa" size="sm" />
@@ -69,7 +69,7 @@ function AuthLayout({ title, description, children, footer }: { title: string; d
               </div>
             </div>
           </div>
-          <p className="mt-6 text-[10px] text-white/30">© 2026 Velora, Inc. · SOC 2 Type II · GDPR ready</p>
+          <p className="mt-6 text-[10px] text-white/30">© 2026 Flowpanel, Inc. · SOC 2 Type II · GDPR ready</p>
         </div>
       </div>
 
@@ -84,7 +84,7 @@ function AuthLayout({ title, description, children, footer }: { title: string; d
         <div className="w-full max-w-sm">
           <div className="mb-8 flex items-center gap-2 lg:hidden">
             <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-[#7c6bff] to-[#4f3ddb] text-[13px] font-bold text-white">V</span>
-            <span className="text-[13px] font-semibold tracking-tight text-fg">Velora</span>
+            <span className="text-[13px] font-semibold tracking-tight text-fg">Flowpanel</span>
           </div>
           <h2 className="text-xl font-semibold tracking-tight text-fg">{title}</h2>
           <p className="mt-1 text-[12.5px] leading-relaxed text-muted">{description}</p>
@@ -144,9 +144,9 @@ function PasswordInput({
 export function Login() {
   const { toast } = useToast();
   const navigate = useNavigate();
-  const [email, setEmail] = useState('sarah@velora.io');
-  const [password, setPassword] = useState('velora-demo');
-  const [remember, setRemember] = useLocalStorage('velora-remember', true);
+  const [email, setEmail] = useState('sarah@flowpanel.io');
+  const [password, setPassword] = useState('flowpanel-demo');
+  const [remember, setRemember] = useLocalStorage('flowpanel-remember', true);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [loading, setLoading] = useState(false);
 
@@ -161,7 +161,7 @@ export function Login() {
     window.setTimeout(() => {
       setLoading(false);
       navigate('/');
-      toast({ title: 'Welcome back, Sarah', description: 'You’re signed in to Velora.', variant: 'success' });
+      toast({ title: 'Welcome back, Sarah', description: 'You’re signed in to Flowpanel.', variant: 'success' });
     }, 500);
   };
 
@@ -169,7 +169,7 @@ export function Login() {
     <AuthLayout
       title="Welcome back"
       description="Sign in to your workspace to keep your team moving."
-      footer={<>New to Velora? <Link to="/register" className="font-medium text-brand hover:underline">Create an account</Link></>}
+      footer={<>New to Flowpanel? <Link to="/register" className="font-medium text-brand hover:underline">Create an account</Link></>}
     >
       <form onSubmit={submit} className="space-y-4">
         <Field label="Email address" error={errors.email}>
@@ -223,7 +223,7 @@ export function Register() {
       update('profile', { ...state.profile, name: form.name.trim(), email: form.email.trim() });
       setLoading(false);
       navigate('/');
-      toast({ title: 'Welcome to Velora', description: 'Your workspace is ready to explore.', variant: 'success' });
+      toast({ title: 'Welcome to Flowpanel', description: 'Your workspace is ready to explore.', variant: 'success' });
     }, 600);
   };
 

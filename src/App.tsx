@@ -64,7 +64,7 @@ function PageTitle() {
   useEffect(() => {
     const segments = location.pathname.split('/').filter(Boolean);
     if (segments.length === 0) {
-      document.title = 'Velora · Free SaaS Dashboard Template';
+      document.title = 'Flowpanel · Free SaaS Dashboard Template';
       return;
     }
     const last = segments[segments.length - 1];
@@ -72,7 +72,7 @@ function PageTitle() {
     let label = pageLabels[last];
     if (previous === 'projects') label = state.projects.find((project) => project.id === last)?.name ?? 'Project';
     if (previous === 'customers') label = state.customers.find((customer) => customer.id === last)?.name ?? 'Customer';
-    document.title = `${label ?? 'Page not found'} · Velora`;
+    document.title = `${label ?? 'Page not found'} · Flowpanel`;
   }, [location.pathname, state.projects, state.customers]);
 
   return null;

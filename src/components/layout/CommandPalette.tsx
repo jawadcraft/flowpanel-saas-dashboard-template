@@ -246,7 +246,7 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
             <span className="flex items-center gap-1"><Kbd><CornerDownLeft className="h-2.5 w-2.5" /></Kbd> open</span>
             <span className="flex items-center gap-1"><Kbd>esc</Kbd> close</span>
           </div>
-          <span className="font-medium text-faint">Velora</span>
+          <span className="font-medium text-faint">Flowpanel</span>
         </div>
       </div>
     </div>,

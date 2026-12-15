@@ -184,7 +184,7 @@ export default function Profile() {
                 <span className="flex h-9 w-9 items-center justify-center rounded-lg text-sm font-bold text-white" style={{ backgroundColor: state.workspace.logoColor }}>V</span>
                 <div className="min-w-0 flex-1">
                   <p className="truncate text-[12px] font-semibold text-fg">{state.workspace.name}</p>
-                  <p className="text-[10px] text-muted">velora.app/{state.workspace.slug}</p>
+                  <p className="text-[10px] text-muted">flowpanel.app/{state.workspace.slug}</p>
                 </div>
                 <Badge variant="brand">{state.workspace.plan}</Badge>
               </div>

@@ -3,13 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Page not found · Velora</title>
+    <title>Page not found · Flowpanel</title>
     <script>
       (function () {
         var location = window.location;
         var segments = location.pathname.split('/').filter(Boolean);
-        var base = segments.length ? '/' + segments[0] + '/' : '/';
-        var rest = segments.slice(1).join('/');
+        // Custom domains serve from the root; project pages live under /<repo>/.
+        var keep = /\.github\.io$/.test(location.hostname) ? 1 : 0;
+        var base = '/' + segments.slice(0, keep).join('/') + (keep ? '/' : '');
+        var rest = segments.slice(keep).join('/');
         var query = location.search ? '&' + location.search.slice(1).replace(/&/g, '~and~') : '';
         location.replace(
           location.protocol +

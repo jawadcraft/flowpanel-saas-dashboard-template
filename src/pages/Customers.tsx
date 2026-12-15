@@ -160,7 +160,7 @@ export default function Customers() {
         columns={columns}
         pageSize={8}
         selectable
-        csvName="velora-customers.csv"
+        csvName="flowpanel-customers.csv"
         onRowClick={(row) => navigate(`/customers/${row.id}`)}
         searchKeys={['name', 'email', 'company']}
         searchPlaceholder="Search customers…"

@@ -97,7 +97,7 @@ export function AccountSettings() {
             <Input aria-label="Location" className="w-full sm:w-[260px]" value={form.location} onChange={(event) => setForm({ ...form, location: event.target.value })} placeholder="San Francisco, CA" />
           </LedgerRow>
           <LedgerRow title="Bio" description={`${form.bio.length}/240 characters Â· shown on your profile.`}>
-            <Textarea aria-label="Bio" rows={3} maxLength={240} className="w-full sm:w-[260px]" value={form.bio} onChange={(event) => setForm({ ...form, bio: event.target.value })} placeholder="A short intro for your profile…" />
+            <Textarea aria-label="Bio" rows={3} maxLength={240} className="w-full sm:w-[260px]" value={form.bio} onChange={(event) => setForm({ ...form, bio: event.target.value })} placeholder="A short intro for your profileï¿½" />
           </LedgerRow>
           <LedgerRow title="Timezone">
             <Select aria-label="Timezone" wrapperClassName="w-full sm:w-[260px]" value={form.timezone} onChange={(event) => setForm({ ...form, timezone: event.target.value })}>
@@ -348,7 +348,7 @@ export function PreferencesSettings() {
       <Panel>
         <div className="border-b border-line px-4 py-3">
           <h3 className="text-[12px] font-semibold text-fg">Keyboard shortcuts</h3>
-          <p className="mt-0.5 text-[10.5px] text-muted">Move faster around Velora.</p>
+          <p className="mt-0.5 text-[10.5px] text-muted">Move faster around Flowpanel.</p>
         </div>
         <div className="grid gap-0 px-4 sm:grid-cols-2">
           {[

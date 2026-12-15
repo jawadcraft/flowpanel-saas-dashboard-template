@@ -291,7 +291,7 @@ export default function Analytics() {
               variant="primary"
               leftIcon={<Download className="h-3.5 w-3.5" />}
               onClick={() => {
-                exportCsv('velora-analytics.csv', chartData.map((row) => ({ Period: row.label, [metricLabel]: row.current, Previous: row.previous ?? '' })));
+                exportCsv('flowpanel-analytics.csv', chartData.map((row) => ({ Period: row.label, [metricLabel]: row.current, Previous: row.previous ?? '' })));
                 toast({ title: 'Analytics exported', description: `${metricLabel} data was downloaded as CSV.`, variant: 'success' });
               }}
             >
@@ -561,7 +561,7 @@ export default function Analytics() {
             pageSize={5}
             searchKeys={['page', 'source', 'device']}
             searchPlaceholder="Search pages…"
-            csvName="velora-top-pages.csv"
+            csvName="flowpanel-top-pages.csv"
             emptyTitle="No pages match these filters"
             emptyDescription="Try another traffic source or device."
             toolbar={

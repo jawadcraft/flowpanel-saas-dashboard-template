@@ -93,7 +93,7 @@ export default function CustomerDetail() {
 
   const downloadInvoice = (invoice: Invoice) => {
     const content = [
-      'VELORA, INC.',
+      'Flowpanel, INC.',
       '548 Market Street, San Francisco, CA 94104',
       '',
       `INVOICE ${invoice.number}`,
@@ -123,7 +123,7 @@ export default function CustomerDetail() {
     })),
     {
       id: 'joined',
-      title: 'Joined Velora',
+      title: 'Joined Flowpanel',
       description: `Started on the ${customer.plan} plan`,
       date: customer.joinedAt,
       tone: 'brand',
@@ -152,7 +152,7 @@ export default function CustomerDetail() {
               variant="secondary"
               leftIcon={<Send className="h-3.5 w-3.5" />}
               onClick={() => {
-                window.location.href = `mailto:${customer.email}?subject=Hello from Velora`;
+                window.location.href = `mailto:${customer.email}?subject=Hello from Flowpanel`;
               }}
             >
               Send email

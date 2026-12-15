@@ -9,7 +9,7 @@ import { CommandPalette } from './CommandPalette';
 export function AppShell() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [paletteOpen, setPaletteOpen] = useState(false);
-  const [collapsed, setCollapsed] = useLocalStorage('velora-sidebar-collapsed', false);
+  const [collapsed, setCollapsed] = useLocalStorage('flowpanel-sidebar-collapsed', false);
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -56,7 +56,7 @@ export function AppShell() {
           </Suspense>
         </main>
         <footer className="mx-auto flex w-full max-w-[1600px] items-center justify-between gap-3 px-4 pb-6 text-[11px] text-faint sm:px-6 lg:px-8">
-          <span>© 2026 Velora, Inc.</span>
+          <span>© 2026 Flowpanel, Inc.</span>
           <span className="inline-flex items-center gap-1.5">
             <span className="h-1.5 w-1.5 rounded-full bg-positive" /> All systems operational
           </span>

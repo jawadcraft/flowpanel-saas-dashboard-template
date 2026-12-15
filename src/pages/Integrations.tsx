@@ -18,7 +18,7 @@ const permissionsFor = (integration: Integration): string[] => {
     Communication: ['Post notifications to selected channels', 'Read channel names you connect'],
     Developer: ['Read repositories and issue metadata', 'Create webhook events on your behalf'],
     Design: ['Embed read-only design previews', 'Access file names in linked projects'],
-    Payments: ['Read subscription and invoice status', 'Sync payment events to Velora'],
+    Payments: ['Read subscription and invoice status', 'Sync payment events to Flowpanel'],
     Productivity: ['Create and update documents you choose', 'Read file names for backups'],
     CRM: ['Sync customer records', 'Read deal stages and owners'],
     Support: ['Read conversation metadata', 'Create tickets from messages'],
@@ -65,7 +65,7 @@ export default function Integrations() {
     <div className="space-y-5">
       <PageHeader
         title="Integrations"
-        description={`Connect Velora with the tools your team already uses. ${connected} of ${state.integrations.length} integrations connected.`}
+        description={`Connect Flowpanel with the tools your team already uses. ${connected} of ${state.integrations.length} integrations connected.`}
         actions={
           <Button variant="primary" leftIcon={<Plus className="h-3.5 w-3.5" />} onClick={() => { setRequestForm({ name: '', category: 'Communication', notes: '' }); setRequestError(''); setRequestOpen(true); }}>
             Request integration
