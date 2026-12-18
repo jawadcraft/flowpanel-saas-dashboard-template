@@ -1,0 +1,34 @@
+﻿name: Deploy docs to Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: deploy-docs
+  cancel-in-progress: true
+jobs:
+  deploy:
+    if: "!startsWith(github.event.head_commit.message, 'chore: deploy docs')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Publish dist to docs/
+        run: |
+          rm -rf docs
+          mkdir -p docs
+          cp -r dist/. docs/
+          touch docs/.nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "chore: deploy docs"
+          git push
